@@ -1,8 +1,8 @@
-# SENSE – Sensor Events for ServiceNow
+# SENS – Sensor Events for ServiceNow
 
 > Status: concept. The design and the first stories are being prepared; nothing is built yet.
 
-**SENSE** is a ServiceNow application that brings the sensors of remote sites into service
+**SENS** is a ServiceNow application that brings the sensors of remote sites into service
 management: telecom BSC / BTS sites, data centers, shops, factories, hospitals. Temperature,
 humidity, air conditioning, power and UPS, generators and fuel, doors, smoke, water: an alarm
 becomes the right incident or field service work order, with the site, its equipment and the
